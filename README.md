@@ -48,11 +48,13 @@ Se analizó si factores como la Edad del Cliente influyen en la Valoración del 
 
 ## 💡 Hallazgos Principales (Insights)
 
-* Estrategia en Japón: Dado el éxito de la tecnología en el sector masculino, se recomienda expandir campañas específicas o abrir nuevas tiendas con este enfoque.
+* En Japón: Los hombres principalmente compran Tecnología , mientras que en las demás categorias no hay una diferencia relevante, la mepresa puede usar esta infomacion para mejorar la distribucion de los productos o si piensa expandir y abrir nuevas tiendas puede iniciar campañas con esta categoría.
 
-* Oportunidad en Francia: Existe una clara división de intereses por género; las campañas de marketing deben ser segmentadas por categoría de producto para maximizar el retorno.
+* En Francia: Las hombres son los principales compradores de muebles y las mujeres son las principales compradoras de la categoría Ropa por lo que es recomendable en ese pais abrir nuevas tiendas en ese rubro.
 
-* Optimización de Márgenes: Se detectaron productos con márgenes casi nulos en ciertas regiones, lo que sugiere una revisión de costos logísticos o precios de lista.
+* En España: La mujeres son la principales compradoras de la categoría tecnología.
+
+* En USA : Las Damas son la principales compradoras de la categoría ropa y cosméticos.
 
 ---
 
